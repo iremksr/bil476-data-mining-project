@@ -4,6 +4,6 @@ Course project for BIL 476 - Data Mining.
 
 Contents:
 - Jupyter Notebook
-- Dataset (or instructions to obtain it)
+- Dataset
 
 Author: İrem Keser
